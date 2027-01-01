@@ -1,0 +1,13 @@
+Starting Single Run, Sweeps and Corners...
+
+Current time: Fri Oct 30 00:17:41 2026 
+Best design point: 1
+Design specs: 
+	my_vlsi_240_nmos_sch_1	corner	Nominal - 
+Design parameters: 
+
+ExplorerRun.0
+Number of points completed: 5
+Number of simulation errors: 0
+ExplorerRun.0 completed. 
+Current time: Fri Oct 30 00:18:20 2026 
